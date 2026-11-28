@@ -1,13 +1,13 @@
 -- Archon Talents Data File
--- Generated: 2026-11-27 08:03:14 UTC
--- Version: 1795788194
+-- Generated: 2026-11-28 08:03:10 UTC
+-- Version: 1795874590
 -- Source: Archon.gg Meta Builds
 -- This is a plain global table, NOT a SavedVariable.
 -- It gets freshly loaded from this file every time the addon loads.
 
 ArchonTalentsData = {
-    version = 1795788194,
-    lastUpdated = "2026-11-27 08:03:14 UTC",
+    version = 1795874590,
+    lastUpdated = "2026-11-28 08:03:10 UTC",
     specData = {
         ["Imperator"] = {
         },
